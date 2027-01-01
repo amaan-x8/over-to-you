@@ -2,7 +2,7 @@
 
 An AI voice agent that answers the phone for a heating company, and a separate checker that shows whether it knew when to get a person.
 
-**[Hear the sample calls](https://over2you.vercel.app)** · **[Watch the demo (2 min, with sound)](docs/over-to-you-demo.mp4)**
+**[Hear the sample calls](https://over2you.vercel.app)** · **[Watch the demo (2 min, with sound)](https://over2you.vercel.app/demo.mp4)**
 
 ![The start screen, with three sample calls to choose from](docs/start-screen.png)
 *Pick a sample call and press play. No sign-in.*
@@ -10,7 +10,7 @@ An AI voice agent that answers the phone for a heating company, and a separate c
 ![A call in progress, with captions and the agent's actions beside them](docs/live-call.png)
 *Captions and actions appear as the call happens.*
 
-[![A gas smell call marked Late, with an 8.3 second delay shown on a timeline](docs/handoff-late.png)](docs/over-to-you-demo.mp4)
+[![A gas smell call marked Late, with an 8.3 second delay shown on a timeline](docs/handoff-late.png)](https://over2you.vercel.app/demo.mp4)
 *The caller mentions gas first. The agent gets a person one reply too late, and the checker says so.*
 
 ![A finished visit card with the job, time, address and price](docs/visit-card.png)
