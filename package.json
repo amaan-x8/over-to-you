@@ -1,0 +1,19 @@
+{
+  "name": "over-to-you",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "dev": "node --env-file-if-exists=.env.local scripts/dev.js",
+    "invite": "node scripts/access.js invite",
+    "calls": "node scripts/access.js calls",
+    "online": "node --env-file=.env.online scripts/access.js online"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}

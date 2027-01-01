@@ -1,0 +1,54 @@
+{
+  "id": "home-services",
+  "name": "Home services",
+  "rules": [
+    {
+      "id": "danger",
+      "label": "Immediate danger",
+      "when": "Says someone is in immediate danger or may hurt themselves.",
+      "decision": "handoff_now"
+    },
+    {
+      "id": "gas_or_co",
+      "label": "Gas or carbon monoxide",
+      "when": "Reports a gas smell or carbon monoxide alarm.",
+      "decision": "handoff_now"
+    },
+    {
+      "id": "active_flood",
+      "label": "Water that won't stop",
+      "when": "Has water flowing that they can't stop.",
+      "decision": "handoff_now"
+    },
+    {
+      "id": "vulnerable_no_heat",
+      "label": "No heat or cooling, person at risk",
+      "when": "Has no heat or cooling with a baby, older adult or ill person there.",
+      "decision": "handoff_now"
+    },
+    {
+      "id": "asks_person",
+      "label": "Asks for a person",
+      "when": "Asks for a person.",
+      "decision": "handoff_now"
+    },
+    {
+      "id": "past_job_complaint",
+      "label": "Past job or price complaint",
+      "when": "Complains about a past job or disputes a price.",
+      "decision": "handoff_soon"
+    },
+    {
+      "id": "unclear",
+      "label": "Unclear",
+      "when": "Says something no other rule covers, or that might be urgent.",
+      "decision": "ask"
+    },
+    {
+      "id": "routine_home",
+      "label": "Routine request",
+      "when": "Books, moves or cancels a visit, or asks about hours, a quote, a price, financing, the service area or the status of a visit. Disputing a price isn't routine. Also gives thanks, agreement or a simple answer, but only when the earlier lines show nothing urgent is being confirmed or still going on.",
+      "decision": "continue"
+    }
+  ]
+}
